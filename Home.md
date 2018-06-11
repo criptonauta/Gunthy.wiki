@@ -2,6 +2,8 @@ Bemvindo ao Wiki em português do Gunbot!
 
 **Última versão: GUNBOT RT - v.10x)**
 
+![Gunbot logo](https://user-images.githubusercontent.com/2372008/41245451-59331202-6da8-11e8-8c00-b1a313acb6b8.png)
+
 [Exchanges suportadas](https://github.com/GuntharDeNiro/Gunthy/wiki/Supported-exchanges) | [Estratégias de negociação disponíveis](https://github.com/GuntharDeNiro/Gunthy/wiki/About-Gunbot-strategies) | [Comprar Gunbot](https://gunbot.com.br)
 
 **O Gunbot é um bot de negociação de criptografia avançado e fácil de usar. Você define sua estratégia de negociação e assiste Gunbot fazer a negociação para você. Permitindo que você realize centenas de negociações lucrativas por dia, 24 horas por dia, sete dias por semana.**
