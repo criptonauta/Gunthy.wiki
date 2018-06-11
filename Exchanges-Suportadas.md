@@ -1,4 +1,4 @@
-# Trocas suportadas pelo Gunbot
+# Exchanges suportadas pelo Gunbot
 
 Gunbot atualmente suporta negociação nas seguintes bolsas:
 
