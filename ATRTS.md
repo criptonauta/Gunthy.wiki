@@ -83,7 +83,18 @@ Parâmetros para configurar indicadores adicionais como confirmação para compr
 
 As ordens são feitas quando as principais configurações da estratégia e os indicadores de confirmação atendem à situação do mercado. Quando o TrailMe! também é usado, deve terminar a trilha enquanto outras condições se encontram. Especialmente quando o TrailMe! é usado em conjunto com os indicadores de confirmação, faz sentido não definir os indicadores muito rigorosos.
 
-
-
-
+| Parâmetro | Valor Padrão | Descrição |
+| --- | --- | --- |
+| `SMAPERIOD` | 50 | **Valores: numérico - representa um número de velas.** Esse parâmetro define os períodos de valor a serem solicitados da exchange para calcular os indicadores. Isso afeta todos os indicadores. Alguns indicadores oferecem sua própria configuração para a quantidade de períodos utilizados, sempre certifique-se de que ele SMAPERIOD esteja definido mais alto do que o número de períodos que outros indicadores exigem. Quando você quiser que os indicadores correspondam aos gráficos de troca da melhor forma possível, use o mesmo SMAPERIOD no Gunbot e na exchange. |
+| `RSI_BUY_ENABLED` | false | **Valores: true ou false.** Definir isso como true garantirá que o Gunbot só comprará quando ambas as condições de compra da estratégia RSI_BUY_LEVEL forem atendidas. |
+| `RSI_SELL_ENABLED` | false | **Valores: true ou false.** Definir isso como true garantirá que o Gunbot só venda quando ambas as condições de venda da estratégia RSI_SELL_LEVEL forem atendidas. |
+| `RSI_BUY_LEVEL` | 30 | **Valores: numéricos, variando entre 0 e 100.** Defina isso para o nível de RSI para o qual você deseja permitir ordens de compra. Por exemplo: quando definido para 40, as ordens de compra só serão feitas quando o RSI chegar a 40 e depois cruzar 40 novamente. |
+| `RSI_SELL_LEVEL` | 70 | **Valores: numéricos, variando entre 0 e 100.** Defina isso para o nível de RSI para o qual você deseja permitir ordens de venda. Por exemplo: quando definido como 60, as ordens de venda só serão colocadas quando o RSI chegar a 60 e depois passar para 60 novamente. |
+| `RSI_LENGTH` | 14 | **valores: numérico, representa um número de períodos de velas.** Defina isso para o número de períodos de vela que você deseja usar para calcular o RSI.O RSI é calculado usando os preços de fechamento do período de RSI_LENGTH - 1 velas anteriores e o último preço. |
+| `STOCH_ENABLED` | false | **Valores: true ou false.** Definir isso como true garantirá que o Gunbot trate somente quando ambas as condições de compra da estratégia e STOCH_BUY_LEVEL / STOCH_SELL_LEVEL forem atendidas. |
+| `STOCH_BUY_LEVEL` | 20 | **Valores: numéricos, variando entre 0 e 100.** Defina isso para o nível estocástico máximo para o qual você deseja permitir ordens de compra. Um sinal de compra ocorre quando ambos Stoch% K e% D estão abaixo do nível de compra definido, adicionalmente% K deve ultrapassar% D. Quando definido para 30, as ordens de compra só serão colocadas quando o Estocástico estiver entre 0 e 30. |
+| `STOCH_SELL_LEVEL` | 80 | **Valores: numéricos, variando entre 0 e 100.** Defina isso para o nível estocástico mínimo no qual você deseja permitir ordens de venda. Um sinal de venda ocorre quando ambos Stoch% K e% D estão acima do nível de venda definido, adicionalmente,% K deve atravessar% D. Quando definido como 70, as ordens de venda só serão colocadas quando o Estocástico estiver entre 70 e 100. |
+| `STOCH_K` | 14 | **Valores: numérico, representa um número de períodos.** O número de períodos usados ​​para calcular o Estocástico% K. |
+| `SLOW_STOCH_K` | 3 | **valores: numérico, representa um número de períodos.** O número de períodos usados ​​para calcular o Slow Stochastic% K. |
+| `STOCH_D` | 3 | **Valores: numérico, representa um número de períodos.** O número de períodos usados ​​para calcular o Estocástico% D. |
 
