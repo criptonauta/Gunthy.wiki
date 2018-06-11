@@ -1,9 +1,9 @@
-* Como obter o Gunbot
+* **Como obter o Gunbot**
    * [Comprando o Gunbot](https://github.com/criptonauta/Gunthy/wiki/1.-Comprando-o-Gunbot)
    * [Revendedores Oficiais](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
-* Exchanges suportadas
+* **Exchanges suportadas**
    * [Exchanges que o Gunbot suporta](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas)
-* Estratégias de negociação
+* **Estratégias de negociação**
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/5.-Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
