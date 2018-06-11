@@ -1,3 +1,6 @@
+* Exchanges suportadas
+   * [Exchanges que o Gunbot suporta](https://github.com/criptonauta/Gunthy/wiki/Exchanges-Suportadas)
+
 * Estratégias de negociação
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
