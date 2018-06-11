@@ -1,4 +1,4 @@
-Bemvindo ao Wiki em português do Gunbot!
+Bem vindo ao Wiki em português do Gunbot!
 
 **Última versão: GUNBOT RT - v.10x**
 
