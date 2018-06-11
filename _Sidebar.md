@@ -4,7 +4,7 @@
 * Estratégias de negociação
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
-   * ATRTS
+   * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
    * Bollinger Bands
    * Bollinger Bands (TA)
    * EMAspread
