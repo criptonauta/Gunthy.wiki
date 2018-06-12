@@ -12,7 +12,7 @@ Gunbot tem um processo de instalação fácil: você só precisa descompactar o 
 Instruções por sistema operacional:
 * [Instalação do Windows](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
 * [Instalação do Macos](https://github.com/criptonauta/Gunthy/wiki/MacOS-Instala%C3%A7%C3%A3o)
-* Instalação do Linux
+* [Instalação do Linux](https://github.com/criptonauta/Gunthy/wiki/Instala%C3%A7%C3%A3o-Linux)
 * Instalação do ARM
 
 ## 3. Execute Gunthy GUI
