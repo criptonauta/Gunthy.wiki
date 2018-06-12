@@ -33,7 +33,7 @@
    * Trailing stop - stop limit
    * Time series analysis
 * **Diversos**
-   * Período de Candlesticks
+   * [Período de Candlesticks](https://github.com/criptonauta/Gunthy/wiki/6.Per%C3%ADodo-de-Candlesticks)
    * Reversal Trading
    * Logs
    * Lidando com bags
