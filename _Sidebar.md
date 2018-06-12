@@ -4,17 +4,17 @@
 * **Exchanges suportadas**
    * [Exchanges que o Gunbot suporta](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas)
 * **Começando
-   *Início Rápido
-   *O que há de novo no v.10
-   *Windows - instalação
-   *Macos - instalação
-   *Linux - instalação
-   *ARM - instalação
+   * Início Rápido
+   * O que há de novo no v.10
+   * Windows - instalação
+   * Macos - instalação
+   * Linux - instalação
+   * ARM - instalação
 * **Configuração
-   *Usando a Gunthy GUI
-   *Configurando o Gunbot
-   *Exemplo de setups
-   *Uso Avançado
+   * Usando a Gunthy GUI
+   * Configurando o Gunbot
+   * Exemplo de setups
+   * Uso Avançado
 * **Estratégias de negociação**
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/5.-Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
@@ -33,10 +33,10 @@
    * Trailing stop - stop limit
    * Time series analysis
 * **Diversos
-   *Período de Candlesticks
-   *Reversal Trading
-   *Logs
-   *Lidando com bags
+   * Período de Candlesticks
+   * Reversal Trading
+   * Logs
+   * Lidando com bags
 * **Add-ons
-   *TradingView
-   *CryptoSight
+   * TradingView
+   * CryptoSight
