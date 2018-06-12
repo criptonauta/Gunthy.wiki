@@ -36,7 +36,7 @@
    * [Período de Candlesticks](https://github.com/criptonauta/Gunthy/wiki/6.Per%C3%ADodo-de-Candlesticks)
    * Reversal Trading
    * Logs
-   * Lidando com bags
+   * [Lidando com bags](https://github.com/criptonauta/Gunthy/wiki/6.a-Lidando-com-Bags)
 * **Add-ons**
    * TradingView
    * CryptoSight
