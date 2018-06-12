@@ -6,7 +6,7 @@
 * **Começando**
    * Início Rápido
    * O que há de novo no v.10
-   * Windows - instalação
+   * [Windows - instalação](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
    * Macos - instalação
    * Linux - instalação
    * ARM - instalação
