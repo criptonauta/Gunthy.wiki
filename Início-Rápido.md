@@ -10,13 +10,13 @@ Caso possua uma licença para a edição Gunbot Lite: use o release fornecido pe
 Gunbot tem um processo de instalação fácil: você só precisa descompactar o arquivo zip em uma nova pasta, renomear a pasta e realizar o passo a passo, conforme seu sistema operacional;
 
 Instruções por sistema operacional:
-* Instalação do Windows
+* [Instalação do Windows](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
 * Instalação do Macos
 * Instalação do Linux
 * Instalação do ARM
 
 ## 3. Execute Gunthy GUI
-Começando com a Gunbot XT Edition, uma nova UI baseada em navegador está oficialmente disponível!
+Começando com a Gunbot, uma nova UI baseada em navegador está oficialmente disponível!
 
 > Recursos no lançamento:
 >* Configure facilmente todas as configurações essenciais do bot.
