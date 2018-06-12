@@ -16,7 +16,7 @@
    * Exemplo de setups
    * Uso Avançado
 * **Estratégias de negociação**
-   * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/5.-Sobre-as-estrat%C3%A9gias-do-Gunbot)
+   * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
    * Bollinger Bands
