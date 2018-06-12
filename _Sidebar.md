@@ -4,7 +4,7 @@
 * **Exchanges suportadas**
    * [Exchanges que o Gunbot suporta](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas)
 * **Começando**
-   * Início Rápido
+   * [Início Rápido](https://github.com/criptonauta/Gunthy/wiki/In%C3%ADcio-R%C3%A1pido)
    * O que há de novo no v.10
    * [Windows - instalação](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
    * [Macos - instalação](https://github.com/criptonauta/Gunthy/wiki/MacOS-Instala%C3%A7%C3%A3o)
