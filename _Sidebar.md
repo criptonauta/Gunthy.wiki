@@ -3,14 +3,14 @@
    * [Revendedores Oficiais](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
 * **Exchanges suportadas**
    * [Exchanges que o Gunbot suporta](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas)
-* **Começando
+* **Começando**
    * Início Rápido
    * O que há de novo no v.10
    * Windows - instalação
    * Macos - instalação
    * Linux - instalação
    * ARM - instalação
-* **Configuração
+* **Configuração**
    * Usando a Gunthy GUI
    * Configurando o Gunbot
    * Exemplo de setups
@@ -32,11 +32,11 @@
    * SMAcross
    * Trailing stop - stop limit
    * Time series analysis
-* **Diversos
+* **Diversos**
    * Período de Candlesticks
    * Reversal Trading
    * Logs
    * Lidando com bags
-* **Add-ons
+* **Add-ons**
    * TradingView
    * CryptoSight
