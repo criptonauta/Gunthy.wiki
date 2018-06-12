@@ -13,7 +13,7 @@ Instruções por sistema operacional:
 * [Instalação do Windows](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
 * [Instalação do Macos](https://github.com/criptonauta/Gunthy/wiki/MacOS-Instala%C3%A7%C3%A3o)
 * [Instalação do Linux](https://github.com/criptonauta/Gunthy/wiki/Instala%C3%A7%C3%A3o-Linux)
-* Instalação do ARM
+* [Instalação do ARM](https://github.com/criptonauta/Gunthy/wiki/ARM-Instala%C3%A7%C3%A3o)
 
 ## 3. Execute Gunthy GUI
 Começando com a Gunbot, uma nova UI baseada em navegador está oficialmente disponível!
