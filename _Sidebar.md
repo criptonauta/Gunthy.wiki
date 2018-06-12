@@ -13,7 +13,7 @@
 * **Configuração**
    * [Usando a Gunthy GUI](https://github.com/criptonauta/Gunthy/wiki/Usando-a-Gunthy-GUI)
    * Configurando o Gunbot
-   * Exemplo de setups
+   * [Exemplo de setups](https://github.com/criptonauta/Gunthy/wiki/Exemplo-de-uso-de-configura%C3%A7%C3%B5es)
    * Uso Avançado
 * **Estratégias de negociação**
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
