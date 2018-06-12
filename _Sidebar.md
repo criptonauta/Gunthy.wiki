@@ -11,7 +11,7 @@
    * [Linux - instalação](https://github.com/criptonauta/Gunthy/wiki/Instala%C3%A7%C3%A3o-Linux)
    * [ARM - instalação](https://github.com/criptonauta/Gunthy/wiki/ARM-Instala%C3%A7%C3%A3o)
 * **Configuração**
-   * Usando a Gunthy GUI
+   * [Usando a Gunthy GUI](https://github.com/criptonauta/Gunthy/wiki/Usando-a-Gunthy-GUI)
    * Configurando o Gunbot
    * Exemplo de setups
    * Uso Avançado
