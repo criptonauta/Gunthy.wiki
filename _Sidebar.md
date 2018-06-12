@@ -8,7 +8,7 @@
    * O que há de novo no v.10
    * [Windows - instalação](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o)
    * [Macos - instalação](https://github.com/criptonauta/Gunthy/wiki/MacOS-Instala%C3%A7%C3%A3o)
-   * Linux - instalação
+   * [Linux - instalação](https://github.com/criptonauta/Gunthy/wiki/Instala%C3%A7%C3%A3o-Linux)
    * ARM - instalação
 * **Configuração**
    * Usando a Gunthy GUI
