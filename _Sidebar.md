@@ -1,3 +1,4 @@
+* [Home](https://github.com/criptonauta/Gunthy/wiki)
 * **Como obter o Gunbot**
    * [Comprando o Gunbot](https://github.com/criptonauta/Gunthy/wiki/1.-Comprando-o-Gunbot)
    * [Revendedores Oficiais](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
