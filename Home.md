@@ -1,9 +1,6 @@
 ## Bem vindo ao Wiki em português do Gunbot!
 
-***
-
-
-**Última versão: GUNBOT RT - v.10x**
+>**Última versão: GUNBOT RT - v.10x**
 
 ![Gunbot logo](https://user-images.githubusercontent.com/2372008/41245451-59331202-6da8-11e8-8c00-b1a313acb6b8.png)
 
