@@ -1,4 +1,4 @@
-# Bem vindo ao Wiki em português do Gunbot!
+## Bem vindo ao Wiki em português do Gunbot!
 
 ***
 
