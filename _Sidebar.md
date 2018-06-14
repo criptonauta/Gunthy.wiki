@@ -39,6 +39,6 @@
    * Logs
    * [Lidando com bags](https://github.com/criptonauta/Gunthy/wiki/6.d-Lidando-com-Bags)
 * **Add-ons**
-   * TradingView
+   * [TradingView](https://github.com/criptonauta/Gunthy/wiki/TradingView)
    * [CryptoSight](https://github.com/criptonauta/Gunthy/wiki/7.a-Cryptosight)
    * [Acrônimos](https://github.com/criptonauta/Gunthy/wiki/Acr%C3%B4nimos)
