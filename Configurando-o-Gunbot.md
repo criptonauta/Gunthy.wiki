@@ -12,10 +12,11 @@ Certifique-se de que nenhum parâmetro seja removido ao configurá-lo. Certifiqu
 > 2. [Telegram](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-telegrama-parte-da-se%C3%A7%C3%A3o-de-bot)
 > 3. [TradingView](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-do-tradingview-parte-da-se%C3%A7%C3%A3o-do-bot)
 > 4. [Ouvinte IMAP](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-do-ouvinte-imap-para-o-plugin-tradingview)
-> 5. WebSockets
-> 6. Exchanges
-> 7. Pares
-> 8. Estratégias
+> 5. [WebSockets](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-websockets-ws)
+> 6. [Exchanges](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#exchanges)
+> 7. [Pares](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#pares)
+> 8. [Overrides](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#overrides-substitui%C3%A7%C3%B5es)
+> 9. [Estratégias](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-estrat%C3%A9gia)
 
 ## Configurações de bot
 Essas configurações definem o comportamento principal do Gunbot.
@@ -173,12 +174,12 @@ Se você quiser substituir as configurações de pares usando a GUI, você pode 
 ## Configurações de estratégia
 As configurações disponíveis para a configuração de estratégias são diferentes para cada estratégia. Descrições detalhadas de todos os parâmetros podem ser encontradas nas páginas que descrevem estratégias individuais.
 
-[Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
-Bandas de Bollinger
-Emotionless
-Gain
-Ichimoku
-Ping-pong
-StepGain
-TSSL
-Estratégias customizadas (beta)
+* [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
+* Bandas de Bollinger
+* Emotionless
+* Gain
+* Ichimoku
+* Ping-pong
+* StepGain
+* TSSL
+* Estratégias customizadas (beta)
