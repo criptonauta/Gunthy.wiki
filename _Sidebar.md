@@ -13,7 +13,7 @@
    * [ARM - instalação](https://github.com/criptonauta/Gunthy/wiki/ARM-Instala%C3%A7%C3%A3o)
 * **Configuração**
    * [Usando a Gunthy GUI](https://github.com/criptonauta/Gunthy/wiki/Usando-a-Gunthy-GUI)
-   * Configurando o Gunbot
+   * [Configurando o Gunbot](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot)
    * [Exemplo de setups](https://github.com/criptonauta/Gunthy/wiki/Exemplo-de-uso-de-configura%C3%A7%C3%B5es)
    * Uso Avançado
 * **Estratégias de negociação**
