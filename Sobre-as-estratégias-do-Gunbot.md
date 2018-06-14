@@ -16,17 +16,17 @@ O Trailing adicional (chamado TrailMe!) significa que, enquanto a estratégia e 
 | `ATRTS` | **Average Trailing Stop Trailing**: usa o indicador ATR para medir as mudanças de volatilidade e negociar em um trailing stop.
 | `bb` | **Bandas de Bollinger**: compre e venda em pontos configuráveis ​​entre as Bandas de Bollinger inferiores e superiores.
 | `BBTA` | **Bandas de Bollinger (TA)**: compre e venda após uma reentrada em pontos configuráveis ​​entre as Bandas de Bollinger inferiores e superiores.
-| EMASPREAD | **EMA spread**: usa o spread entre a EMA lenta e rápida para negociar quando a direção do preço muda.
-| emotionless | **Emotionless (Sem emoção)**: Um estratégia ‘fechada’. Não há parâmetros estratégicos configuráveis. Perfeito para os traders inexperientes.
-| gain | **Ganho**: compre em uma porcentagem abaixo da EMA, venda quando seu ganho definido for atingido.
-| ichimoku | **Ichimoku**: algoritmo de negociação baseado no indicador de nuvem Ichimoku.
-| MACD | **Média móvel de convergência/divergência**: usa o indicador MACD para negociar quando o momento muda.
-| MACDH | **Histograma de convergência/divergência média móvel**: usa o histograma MACD para trocar quando o momento muda.
-| pp | **Pingue-pongue**: defina um preço fixo de compra e venda, perfeito para moedas que permaneçam dentro de uma faixa de preço previsível.
-| stepgain | **Passo a passo**: como gain, mas depois de atingir o nível inicial de compra ou venda, um observador de tendências verificará se os preços irão diminuir ou aumentar ainda mais - certificando-se de comprar ou vender apenas quando a tendência se reverter.
-| SMACROSS | **Cruzamentos de média móvel simples**: usa cruzamentos de SMA rápido e lento para negociar quando a direção do preço muda.
-| tssl | **Trailing Stop/Stop Limit**: usa uma faixa móvel em torno dos preços de mercado para compra e venda, rastreando níveis ideais de compra e venda.
-| tsa | Análise de séries temporais (Time series analysis): tenta prever preços futuros e negociações em reversões de tendências previstas.
+| `EMASPREAD` | **EMA spread**: usa o spread entre a EMA lenta e rápida para negociar quando a direção do preço muda.
+| `emotionless` | **Emotionless (Sem emoção)**: Um estratégia ‘fechada’. Não há parâmetros estratégicos configuráveis. Perfeito para os traders inexperientes.
+| `gain` | **Ganho**: compre em uma porcentagem abaixo da EMA, venda quando seu ganho definido for atingido.
+| `ichimoku` | **Ichimoku**: algoritmo de negociação baseado no indicador de nuvem Ichimoku.
+| `MACD` | **Média móvel de convergência/divergência**: usa o indicador MACD para negociar quando o momento muda.
+| `MACDH` | **Histograma de convergência/divergência média móvel**: usa o histograma MACD para trocar quando o momento muda.
+| `pp` | **Pingue-pongue**: defina um preço fixo de compra e venda, perfeito para moedas que permaneçam dentro de uma faixa de preço previsível.
+| `stepgain` | **Passo a passo**: como gain, mas depois de atingir o nível inicial de compra ou venda, um observador de tendências verificará se os preços irão diminuir ou aumentar ainda mais - certificando-se de comprar ou vender apenas quando a tendência se reverter.
+| `SMACROSS` | **Cruzamentos de média móvel simples**: usa cruzamentos de SMA rápido e lento para negociar quando a direção do preço muda.
+| `tssl` | **Trailing Stop/Stop Limit**: usa uma faixa móvel em torno dos preços de mercado para compra e venda, rastreando níveis ideais de compra e venda.
+| `tsa` | Análise de séries temporais (Time series analysis): tenta prever preços futuros e negociações em reversões de tendências previstas.
 
 **Os nomes de estratégias diferenciam maiúsculas de minúsculas.**
 
