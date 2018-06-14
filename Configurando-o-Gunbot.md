@@ -42,7 +42,7 @@ Recomenda-se usar os valores padrão, a menos que você saiba o que está fazend
 |`MINIMUM_VOLUME_GOOD_CURRENCY`| 200 | **Valor: numérico - representa o volume de 24 horas na moeda base.** Define o limite do volume de negociação para sugestões de pares.|
 |`MINIMUM_VARIATION_SUGGEST_TRADE`| 1 | **Valor: numérico - representa uma quantidade de BTC.** Define a variação mínima de 24 horas para sugestões de pares. A volatilidade é calculada pela distância do preço atual aos preços mais baixos e mais altos.|
 
-## Configurações de telegrama (parte da seção de bot)
+## Configurações de Telegram (parte da seção de bot)
 Quando você quiser que o Gunbot envie notificações do Telegram para cada negociação feita, é aqui que você configura isso. 
 
 Etapas necessárias:
@@ -52,3 +52,16 @@ Etapas necessárias:
 3. Ative notificações de telegrama para o Gunbot e insira o token e o ID que você acabou de anotar.
 4. Inicie um bate-papo com o nome de usuário que você escolheu para o seu bot e aperte o botão Iniciar.
 
+| Parâmetro | Valor padrão | Descrição |
+| :---: | :---: | --- |
+|`TELEGRAM_ENABLED`| true | **Valor: true ou false.** Habilite isso para que o Gunbot envie notificações através do Telegram de todas as transações feitas.|
+|`TELEGRAM_NICK`| Gunbot | **Valor: string.** Cada notificação de negociação começa com o apelido definido aqui. Use isso para verificar facilmente de qual instância do bot as notificações foram enviadas.|
+|`TOKEN`| put_your_TOKEN_here | **Valor: string.**  O token do seu bot no Telegram. |
+|`TG_TEST`| put_your_TELEGRAM_ID_here| **Valor: String.** O Telegram ID do seu bot.|
+
+##Configurações do Tradingview (parte da seção do bot)
+
+Estes são relevantes somente se você comprou o plugin Tradingview, apenas deixe-o nos valores padrão se você não estiver planejando usar o plugin.
+
+| Parâmetro | Valor padrão | Descrição |
+| :---: | :---: | --- |
