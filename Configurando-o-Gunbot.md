@@ -83,3 +83,102 @@ Estes são relevantes somente se você comprou o plugin Tradingview, apenas deix
 
 | Parâmetro | Valor padrão | Descrição |
 | :---: | :---: | --- |
+|`enabled`| false | Defina isso como true para ativar o plug-in do Tradingview. Você precisa adquirir uma licença para isso.|
+||`authorized_froms`| [" noreply@tradingview.com "] | Defina o endereço de email do remetente do Tradingview que você deseja usar.|
+|`user`| YOUR_EMAIL_HERE|Defina seu próprio endereço de e-mail aqui. Este endereço escuta mails da Tradingview.|
+|`password`|YOUR_PASSWORD_HERE|Insira a senha do seu próprio endereço de e-mail.|
+|`host`|imap.gmail.com|O endereço do servidor IMAP ao qual o plug-in precisa se conectar.|
+|`port`| 993 | O número da porta do servidor IMAP.|
+|`tls`|true|Define se a criptografia TLS é usada para a conexão IMAP.|
+|`rejectUnauthorized`|false| |
+
+## Configurações de WebSockets (ws)
+Essas configurações são usadas para configurar o número da porta e o nome do host para WebSockets.
+
+Recomenda-se usar os valores padrão, a menos que você saiba o que está fazendo.
+
+| Parâmetro | Valor padrão | Descrição |
+| :---: | :---: | --- |
+|`port`| 5000 | Você pode alterar a porta para WebSockets aqui.|
+|`clientport`| 3000 | Você pode alterar a porta do cliente para interfaces da web de terceiros aqui.|
+|`hostname`| 127.0.0.1 | O endereço IP ou nome do host a ser usado para WebSockets. Padrões para o seu localhost. Um IP externo também pode ser definido.|
+
+## Exchanges
+Nesta seção, você insere sua chave de API e segredo para as exchanges nas quais deseja negociar. Você não precisa remover as exchanges nas quais não deseja negociar.
+
+>Recomenda-se executar apenas uma exchange por instância do Gunbot. Ao usar a GUI, uma nova instância do Gunbot é iniciada automaticamente para cada configuração executada. Ao executar sem GUI: crie uma segunda instância para sua segunda exchange copiando sua pasta Gunbot e certificando-se de que a port (na seção ws) esteja definida de maneira diferente para cada instância.
+
+Se você quiser usar uma chave de API diferente para negociação do que a que você inicialmente registrou conosco, não há problema! Você pode simplesmente usar uma nova chave sem entrar em contato com o suporte. Certifique-se de manter a chave inicialmente registrada ativa.
+
+As seguintes opções existem para configurar chaves de exchanges. Preencha apenas aqueles que você realmente precisa e registre uma licença do Gunbot. O Gunbot requer todas as permissões da API, exceto retiradas.
+
+| Parâmetro | Valor padrão | Descrição |
+| :---: | :---: | --- |
+|`masterkey`|YOURMASTERAPIKEY| A chave da exchange usada para sua compra do Gunbot (ou a última chave registrada). Usado para autenticação com o servidor de licenças Gunbot. Não necessariamente usado para negociação, _a chave precisa existir na exchange_.|
+|`mastersecret`|YOURMASTERSECRETKEY| O segredo que pertence à chave usada para sua compra do Gunbot e ativada pelo suporte.|
+|`key`|YOURAPIKEY| A chave da API da Exchange que você deseja usar para negociar com o Gunbot. Precisa estar na mesma conta de exchange que o masterkey e precisa ter permissões de negociação. Você também pode inserir a chave mestra aqui novamente para negociar com essa chave.|
+|`secret`|YOURSECRETKEY|Altere esse valor para o segredo que pertence à sua chave de API que você deseja usar para negociação.|
+|`clientId`| YOURCLIENTID | Digite seu ID de cliente CEX. Relevante apanas para a CEX.|
+|`passphrase`|YOURPASSPHRASE| Digite seu código de acesso da API do GDAX. Relevante apenas para a GDAX.|
+
+>### **VOCÊ É RESPONSÁVEL POR SUAS PRÓPRIAS CHAVES. NÃO PERCA SUA CHAVE MASTER E SEGREDO MESTRE. FAÇA SEMPRE UMA CÓPIA.**
+>Certifique-se de que guarda com segurança uma cópia da sua chave mestra e do seu segredo. Nunca desative a autenticação de dois fatores na sua exchange quando não for estritamente necessário.
+
+## Pares
+Nas seções de pares você pode configurar quais pares usar, em qual exchange e qual estratégia deve ser usada, substituições opcionais são possíveis. Você precisa remover todos os pares de exemplo no arquivo config.js que você não está planejando usar. Os pares precisam ser escritos em CAPS.
+
+_A moeda base definida é aquela que você deseja acumular_. Você usa a moeda base para comprar outro ativo e o revende para obter lucro na moeda base. Gunbot sempre venderá todos os ativos quando vender, e comprará de acordo com o seu limite de negociação.
+
+Gunbot normaliza a notação de pares, então todos os pares para todas as trocas seguem a mesma lógica:
+
+**BASECOIN-QUOTECOIN**
+
+Todos os pares com BTC como moeda base são escritos como:
+
+**BTC-ETH**, **BTC-OK**, **BTC-XLM**
+
+Todos os pares com USDT como moeda base são escritos como:
+
+**USDT-BTC**, **USDT-ETH**, **USDT-XMR**
+
+Paraalgumas moedas no Bitfinex, o nome de exibição da API é obrigatório. Esses são:
+
+IOTA = **IOT**
+
+DASH = **DSH**
+
+QTUM = **QTM**
+
+DATA = **DAT**
+
+QASH = **QSH**
+
+>Aviso: nunca negocie em pares diferentes que cruzam na mesma conta de exchange. Você não deve negociar BTC-ETH e ETH-LTC na mesma conta, ou quaisquer outros pares em que uma moeda esteja presente em ambos os pares. Esta não é uma limitação do Gunbot, mas uma limitação da carteira de câmbio.
+>
+>O problema é que você só tem uma carteira para cada moeda em sua conta de exchange. Isso resulta em uma batalha de fundos se você executar pares que se cruzam. Por exemplo, BTC-ETH e ETH-XMR são cruzados. A BTC-ETH venderá toda a sua ETH e deixará a ETH-XMR sem financiamento.
+
+## Overrides (Substituições)
+As configurações feitas em uma estratégia são globais e se aplicam a todos os pares configurados para usar essa estratégia. Caso você queira que pares específicos usem valores diferentes para alguns parâmetros, você pode substituir isso em um par.
+
+Por exemplo: Configurar um par para usar `bb` como estratégia e substituir o valor `MIN_VOLUME_TO_SEL`L definido na estratégia bb seria semelhante a isto em config.js:
+
+`"BTC-DASH": { "strategy": "bb", "enabled": true, "override": {"MIN_VOLUME_TO_SELL": 0.01}}`
+
+Ao definir "ativado" como falso, o Gunbot não fará o ciclo de um par até que seja ativado novamente.
+
+Se você quiser substituir as configurações de pares usando a GUI, você pode fazer isso na página de configuração de edição, como mostrado abaixo:
+
+![](https://user-images.githubusercontent.com/2372008/36449655-b4fc264c-168b-11e8-8eb8-10d3f05ca7ba.gif)
+
+## Configurações de estratégia
+As configurações disponíveis para a configuração de estratégias são diferentes para cada estratégia. Descrições detalhadas de todos os parâmetros podem ser encontradas nas páginas que descrevem estratégias individuais.
+
+[Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
+Bandas de Bollinger
+Emotionless
+Gain
+Ichimoku
+Ping-pong
+StepGain
+TSSL
+Estratégias customizadas (beta)
