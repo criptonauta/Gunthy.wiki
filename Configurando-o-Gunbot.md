@@ -65,3 +65,21 @@ Estes são relevantes somente se você comprou o plugin Tradingview, apenas deix
 
 | Parâmetro | Valor padrão | Descrição |
 | :---: | :---: | --- |
+|`TV_GAIN`|0.6| **Valor: numérico - representa uma porcentagem.** Defina um ganho mínimo em% que as negociações iniciadas pela Tradingview devem cumprir. Quando as ordens de venda estão sendo colocadas pela Tradingview que teriam um ganho menor do que esse valor, a Gunbot não fará o pedido. Use isso para evitar a venda com perda.|
+|`TV_TRADING_LIMIT_BUY`| 0.001 | **Valor: numérico - representa um valor na moeda base.** Este valor define o limite de negociação para cada pedido de compra feito através do Tradingview. O valor padrão de 0.001 colocaria ordens máximas de 0.001 BTC quando usado em um par BTC_x.|
+|`TV_TRADING_LIMIT_BUY_PYRAMID`| 0.001 | **Valor: numérico - representa um valor na moeda base.** Este valor define o limite de negociação para cada ordem de compra de pirâmide feita através do Tradingview. O valor padrão de 0.001 colocaria ordens máximas de 0.001 BTC quando usado em um par BTC_x.|
+|`TV_PYRAMID`| true | **Valor: true ou false.** Definir esse valor como true ativa a venda em pirâmide, o valor para cada ordem de venda em pirâmide é definido por TV_TRADING_LIMIT_SELL. Piramidar é colocar o seu lucro gerado no trade no montante total a ser usado, aumentando, assim, o `TRADING_LIMIT` naquele par.|
+|`PYRAMID_BUY`| true | **Valor: true ou false.** Definir esse valor como true permite a compra em pirâmide, o valor para cada ordem de compra da pirâmide é definido por `TV_TRADING_LIMIT_BUY_PYRAMID`.
+|`TV_TRADING_LIMIT_SELL`| 0.001 | **Valor: numérico - representa um valor na moeda base.** Este valor define o limite de negociação para ordens de venda feitas através do Tradingview. O valor padrão de 0.001 colocaria ordens máximas de 0.001 BTC quando usado em um par BTC_x.|
+|`TV_PROTECTION| true | **Valor: true ou false.** Quando definido como true, o Gunbot verificará se existe um lucro global antes de vender, conforme especificado em `TV_GAIN`. Quando definido como false, o Gunbot executará todo o TradingView sem interferir em sua estratégia personalizada. |
+|`TV_STOPLOSS_PERCENTAGE`| 60 | **Valor: numérico - representa uma porcentagem.** Porcentagem abaixo do preço médio de compra pelo qual um sinal de venda deve substituir TV_PROTECTION e vendê-lo de uma forma stop-loss.|
+|`TV_TRADING_LIMIT_CAP`| 0.9 | **Valores: numérico - representa um valor na moeda base.** A quantidade máxima de moeda base a ser investida em um par.|
+|`RETRY_TV_ORDER`| false | **Valor: true ou false.** Ative isso quando tiver problemas ao receber vários alertas. O Gunbot repete os pedidos de processamento por 15 minutos até que o pedido expire.|
+|`TV_TRADING_LIMIT_ALLIN`| false | **Valor: true ou false.** Quando definido como verdadeiro, cada pedido de compra usará todo o saldo da moeda base disponível.|
+|`TV_MVTS`| 0.001 | **Valor: numérico - representa o valor total de uma participação de moedas na moeda base.** Define um limite para ordens de venda. Se você possui menos do que o valor definido, as ordens de venda não serão colocadas e o bot entrará no modo de compra novamente.|
+
+## Configurações do ouvinte Imap (para o plugin Tradingview)
+Estes são relevantes somente se você comprou o plugin Tradingview, apenas deixe-o nos valores padrão se você não estiver planejando usar o plugin.
+
+| Parâmetro | Valor padrão | Descrição |
+| :---: | :---: | --- |
