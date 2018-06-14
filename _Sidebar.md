@@ -20,7 +20,7 @@
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
    * ADX
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
-   * Bollinger Bands
+   * [Bollinger Bands](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
    * Bollinger Bands (TA)
    * EMAspread
    * Emotionless
