@@ -59,7 +59,7 @@ Etapas necessárias:
 |`TOKEN`| put_your_TOKEN_here | **Valor: string.**  O token do seu bot no Telegram. |
 |`TG_TEST`| put_your_TELEGRAM_ID_here| **Valor: String.** O Telegram ID do seu bot.|
 
-##Configurações do Tradingview (parte da seção do bot)
+## Configurações do Tradingview (parte da seção do bot)
 
 Estes são relevantes somente se você comprou o plugin Tradingview, apenas deixe-o nos valores padrão se você não estiver planejando usar o plugin.
 
