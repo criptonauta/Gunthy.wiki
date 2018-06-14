@@ -10,16 +10,16 @@ Combinado com RSI, Estocástico ou MFI, esta pode ser uma das estratégias mais 
 
 >**Conteúdo:**
 >
-> 1. Exemplos
-> 2. Parâmetros de estratégia
-> 3. Comprando
-> 4. Venda
-> 5. Geral
-> 6. TrailMe!
-> 7. Indicadores de confirmação
-> 8. Reversal Trading
-> 9. Double Up
-> 10. Parâmetros não utilizados
+> 1. [Exemplos](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#exemplos)
+> 2. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#par%C3%A2metros-de-estrat%C3%A9gia)
+> 3. [Comprando](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#comprando)
+> 4. [Vendendo](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#vendendo)
+> 5. [Geral](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#geral)
+> 6. [TrailMe!](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#trailme)
+> 7. [Indicadores de confirmação](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#indicadores-de-confirma%C3%A7%C3%A3o)
+> 8. [Reversal Trading](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#negocia%C3%A7%C3%A3o-de-revers%C3%A3o)
+> 9. [Double Up](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#double-up)
+> 10. [Parâmetros não utilizados](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands#par%C3%A2metros-n%C3%A3o-utilizados)
 
 ![](https://user-images.githubusercontent.com/2372008/40925551-4a0d684c-681a-11e8-8ea6-f0e6fba1af56.PNG)
 
