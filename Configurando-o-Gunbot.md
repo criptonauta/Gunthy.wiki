@@ -8,7 +8,7 @@ Certifique-se de que nenhum parâmetro seja removido ao configurá-lo. Certifiqu
 
 >**Conteúdo:**
 >
-> 1. [Bot](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#bot_settings)
+> 1. [Bot](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-bot)
 > 2. Telegram
 > 3. TradingView
 > 4. Ouvinte IMAP
