@@ -10,7 +10,7 @@ Certifique-se de que nenhum parâmetro seja removido ao configurá-lo. Certifiqu
 >
 > 1. [Bot](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-bot)
 > 2. [Telegram](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-de-telegrama-parte-da-se%C3%A7%C3%A3o-de-bot)
-> 3. TradingView
+> 3. [TradingView](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#configura%C3%A7%C3%B5es-do-tradingview-parte-da-se%C3%A7%C3%A3o-do-bot)
 > 4. Ouvinte IMAP
 > 5. WebSockets
 > 6. Exchanges
