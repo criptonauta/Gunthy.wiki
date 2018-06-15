@@ -21,7 +21,7 @@
    * ADX
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
    * [Bollinger Bands](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
-   * Bollinger Bands (TA)
+   * [Bollinger Bands (TA)](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands-TA)
    * EMAspread
    * Emotionless
    * Gain
