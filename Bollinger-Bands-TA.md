@@ -1,4 +1,4 @@
-# Bollinger Bands
+# Bollinger Bands TA
 
 >[Info sobre Bollinger Bands](https://en.wikipedia.org/wiki/Bollinger_Bands)
 
