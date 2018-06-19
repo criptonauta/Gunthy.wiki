@@ -18,7 +18,7 @@
    * [Uso Avançado](https://github.com/criptonauta/Gunthy/wiki/Uso-Avan%C3%A7ado)
 * **Estratégias de negociação**
    * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
-   * ADX
+   * [ADX](https://github.com/criptonauta/Gunthy/wiki/ADX)
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
    * [Bollinger Bands](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
    * [Bollinger Bands (TA)](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands-TA)
