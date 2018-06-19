@@ -22,7 +22,7 @@
    * [ATRTS](https://github.com/criptonauta/Gunthy/wiki/ATRTS)
    * [Bollinger Bands](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
    * [Bollinger Bands (TA)](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands-TA)
-   * EMAspread
+   * [EMAspread](https://github.com/criptonauta/Gunthy/wiki/EMAspread)
    * Emotionless
    * Gain
    * Ichimoku
