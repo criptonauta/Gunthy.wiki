@@ -4,7 +4,7 @@ Essa estratégia é baseada no [ADX](https://www.investopedia.com/articles/tradi
 Para refinar essa estratégia, outros indicadores estão disponíveis para serem usados ​​como confirmação tanto para compra quanto para venda. Por exemplo, você poderia ter Gunbot comprar quando os preços estão subindo com uma forte tendência e quando o RSI é menor igual a 40.
 
 >**Aviso:** Restrições normais como "compre uma vez, venda uma vez" não se aplicam a esta estratégia: cada vez que o critério de compra ocorrer,
-> o Gunbot colocará uma ordem de compra tão alta quanto definida `TRADING_LIMIT`. O ganho não é um fator, portanto, esteja ciente de que as ordens de vendas podem levar a perdas.
+> o Gunbot colocará uma ordem de compra tão alta quanto definida em `TRADING_LIMIT`. O ganho não é um fator, portanto, esteja ciente de que as ordens de vendas podem levar a perdas.
 
 >**Conteúdo:**
 >
