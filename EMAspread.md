@@ -6,8 +6,6 @@ O spread é calculado em cada ciclo, subtraindo o menor valor de EMA do maior EM
 
 Para refinar essa estratégia, outros indicadores estão disponíveis para serem usados ​​como confirmação tanto para compra quanto para venda. Por exemplo, você pode comprar o Gunbot quando o spread do EMA começar a diminuir e o RSI estiver abaixo de 30.
 
-Aviso: Restrições normais como "compre uma vez, venda uma vez" não se aplicam a esta estratégia: cada vez que o critério de compra ocorrer,> o Gunbot colocará uma ordem de compra tão alta quanto definida TRADING_LIMIT. O ganho não é um fator, portanto, esteja ciente de que as ordens de vendas podem levar a perdas.
-
 >**Aviso:** Restrições normais como "compre uma vez, venda uma vez" não se aplicam a esta estratégia: cada vez que o critério de compra ocorrer,
 > o Gunbot colocará uma ordem de compra tão alta quanto definida TRADING_LIMIT. O ganho não é um fator, portanto, esteja ciente de que as ordens de vendas podem levar a perdas.
 
