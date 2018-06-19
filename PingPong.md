@@ -3,18 +3,18 @@ Essa estratégia pode ser usada para pares que se movem para cima e para baixo e
 
 Para refinar essa estratégia, outros indicadores estão disponíveis para serem usados ​​como confirmação tanto para compra quanto para venda. Por exemplo, você poderia ter Gunbot comprar a um preço específico somente quando o RSI é 30 ou menor.
 
->[Afinador de Pingpong (obrigado @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)>
+>[Afinador de PingPong (obrigado @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 >**Conteúdo:**
 >
-> 1. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#par%C3%A2metros-de-estrat%C3%A9gia)
-> 2. [Compra](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#comprando)
-> 3. [Venda](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#vendendo)
-> 4. [Geral](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#geral)
-> 5. [TrailMe!](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#trailme)
-> 6. [Indicadores de confirmação](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#indicadores-de-confirma%C3%A7%C3%A3o)
-> 7. [Negociação de reversão](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#negocia%C3%A7%C3%A3o-de-revers%C3%A3o)
-> 8. [Double Up](https://github.com/criptonauta/Gunthy/wiki/PINGPONG#double-up)
+> 1. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/PingPong#par%C3%A2metros-de-estrat%C3%A9gia)
+> 2. [Compra](https://github.com/criptonauta/Gunthy/wiki/PingPong#comprando)
+> 3. [Venda](https://github.com/criptonauta/Gunthy/wiki/PingPong#vendendo)
+> 4. [Geral](https://github.com/criptonauta/Gunthy/wiki/PingPong#geral)
+> 5. [TrailMe!](https://github.com/criptonauta/Gunthy/wiki/PingPong#trailme)
+> 6. [Indicadores de confirmação](https://github.com/criptonauta/Gunthy/wiki/PingPong#indicadores-de-confirma%C3%A7%C3%A3o)
+> 7. [Negociação de reversão](https://github.com/criptonauta/Gunthy/wiki/PingPong#negocia%C3%A7%C3%A3o-de-revers%C3%A3o)
+> 8. [Double Up](https://github.com/criptonauta/Gunthy/wiki/PingPong#double-up)
 
 ## Parâmetros de estratégia
 As opções de configurações `pp` a seguir estão disponíveis e podem ser definidas na guia estratégias da GUI ou na seção de estratégias do arquivo config.js.
