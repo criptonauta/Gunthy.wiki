@@ -56,6 +56,7 @@ Configurações gerais para `EMASPREAD`. Incluir os indicadores relevantes.
 
 ## Parâmetros não utilizados
 Essas configurações não têm função `emotionless` e atuam como espaços reservados. **Não os remova**.
+
 | Parâmetro | Descrição |
 | --- | --- |
 | `BUY_LEVEL` | Placeholder. |
