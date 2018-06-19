@@ -32,7 +32,7 @@
    * StepGain
    * SMAcross
    * Trailing stop - stop limit
-   * Time series analysis
+   * Time Series Analysis
 * **Diversos**
    * [Período de Candlesticks](https://github.com/criptonauta/Gunthy/wiki/6.Per%C3%ADodo-de-Candlesticks)
    * [Reversal Trading](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading)
