@@ -154,7 +154,7 @@ Configurações para usar o double up.
 | `STDV` | 2 | **Valores: numérico (recomendado: entre 1.9 e 2.1) - representa um valor multiplicador usado no cálculo das bandas de bollinger.** Este valor define o multiplicador usado para o cálculo das bandas de bollinger inferior e superior. Isso só é usado quando `DU_METHOD` está definido como HIGHBB. |
 
 ## Parâmetros não utilizados
-Essas configurações não têm função `ATRTS` e atuam como espaços reservados. **Não os remova**.
+Essas configurações não têm função `bb` e atuam como espaços reservados. **Não os remova**.
 
 | Parâmetro | Descrição |
 | --- | --- |
