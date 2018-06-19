@@ -97,3 +97,46 @@ As ordens são feitas quando as principais configurações da estratégia e os i
 | `EMA2` | 8 | **Valor: numérico - representa um número de castiçais.** Defina isso com a quantidade de velas que você deseja usar para o seu EMA rápido. O preço de fechamento de cada vela é usado no cálculo rápido do EMA. Por exemplo: quando você define `PERIOD` como 5 e deseja usar 1h para EMA rápido, é necessário definir `EMA2 `como 12 (12 * 5 mins). |
 | `OKKIES_MODE` | true | **Valores: true ou false.** Definir isso como true desativa pedidos quando há muita pressão de preço e volume no BTC. Essa configuração é dependente `BTC_MONEY_FLOW`. Use-o somente se as bombas BTC tiverem um efeito significativo no seu par de operações. |
 | `BTC_MONEY_FLOW` | 35 | **Valores: numéricos, variando entre 0 e 100.** Define o valor no Money Flow Index (MFI) para BTC-USD que `OKKIES_MODE` desativa pedidos para. Assim que a MFI atingir o valor definido ou cair abaixo dela, OKKIES_MODE estará ativa. O valor padrão de 35 indica que o mercado BTC-USD está se movendo para território de sobrevenda e pode começar a um pump em breve. Enquanto o BTC-USD for o território de sobrevenda definido, nenhum pedido será feito. |
+
+## Negociação de reversão
+Configurações para [negociação de reversão](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading).
+
+| Parâmetro | Valor Padrão | Descrição |
+| --- | --- | --- |
+| `RT_ENABLED` | false | **Valor: true ou false.** Quando definido como true e há queda de preços, a negociação de reversão tentará usar os ativos originalmente investidos em sua bag para acumular mais unidades, que podem ser vendidas com lucro mais cedo do que a bag original. Quando o double up é ativado, o RT será iniciado quando `DU_CAP_COUNT` for atingido. |
+| `RT_GAIN` | 1 | **Valor: numérico - representa uma porcentagem.** Define a queda percentual após a compra inicial ou RT_BUY para acionar um RT_SELL. Certifique-se de definir isso mais alto do que o spread entre lance e pedir para evitar recompras indesejadas. Quando definido como 2 e a última compra tiver um preço de 100, um RT_SELL ocorre quando o preço é 98 ou inferior. A negociação reversa esperará que os preços caiam RT_BUY_LEVELe comprem mais unidades de volta. Quando os preços sobem em vez de descer, pode acontecer que a bag seja recomprada ao preço de equilíbrio. |
+| `RT_BUY_LEVEL` | 2 | **Valor: numérico - representa uma porcentagem.** Isso define a porcentagem em que o preço deve cair após RT_SELL para acionar RT_BUY. Quando definido como 2 e o último RT_SELL ocorreu a um preço de 100, ocorre um RT_BUY quando o preço é 98 ou inferior. A negociação de reversão, em seguida, aguardará para vender para obter lucro ou para outra RT_SELL quando os preços continuarem caindo. |
+| `RT_SELL_UP` | 0.1 | **Valor: numérico - representa uma porcentagem acima do último preço de compra.** Isso define o ponto de partida para rastrear um RT_SELL. Só funciona quando `TM_RT_SELL` está ativado. Quando você define isso como 1 e o preço aumenta 1% após um RT_BUY, o trailing de venda é ativado para colocar o próximo RT_SELL o mais alto possível. O intervalo de venda é configurável com `TRAIL_ME_RT_SELL_RANGE`. Opcionalmente, você pode usar `RT_TREND_ENABLED` para continuar com RT_SELL_UP quando a tendência de previsão indica uma forte tendência de alta. |
+| `RT_TREND_ENABLED` | false | **Valor: true ou false.** Permite o uso de previsão de tendência para a colocação de pedidos RT_BUY ou RT_SELL ao usar TM_RT_SELL e/ou TRAIL_ME_BUY. O indicador de tendência de previsão combina smacross, xtrend e a previsão de séries temporais para fornecer uma indicação da força de uma tendência. Isso pode ser usado para colocar somente ordens RT_BUY ou RT_SELL quando houver, respectivamente, uma forte tendência de baixa ou de alta. |
+| `RT_MAXBAG_PROTECTION` | 10 | **Valor: numérico - representa uma porcentagem.** Define a diferença máxima entre o preço médio comprado e o preço atual para iniciar o RT. Quando a diferença é maior, o RT não será iniciado. Isso é usado como uma proteção contra o início da negociação de reversão em bolsas que já caíram demais para o processo funcionar de forma eficaz. |
+
+## Double up
+Configurações para usar o double up.
+
+| Parâmetro | Valor Padrão | Descrição |
+| --- | --- | --- | 
+| `DOUBLE_UP` | false | **Valor: verdadeiro ou falso.** Quando definido como true, DOUBLE_UP tentará se livrar de malas pela média abaixo. Funciona em todas as estratégias. Averaging down pode usar um monte de equilíbrio, verifique se você tem o suficiente da sua moeda base disponível para cobrir cada compra dupla. O Gunbot começará a calcular a média de um saco de acordo com a sua configuração para `DU_METHOD`. Averaging down significa que você compra mais unidades a um preço mais baixo, reduzindo o preço médio por unidade. |
+| `DU_METHOD` | HIGHBB | **Valor: HIGHBB ou RSI .** Isso define o acionador para colocar pedidos de compra com o dobro. Quando definido como HIGHBB, o Gunbot começará a calcular a média de um saco quando o Bollinger Bands superior cair abaixo do preço comprado (não a distância dele como definido HIGH_BB) e o preço atual é uma porcentagem abaixo do último preço comprado, conforme definido `DU_BUYDOWN`. Quando definido como RSI , as ordens de compra só serão feitas quando o conjunto `RSI_BUY_LEVEL` for atingido e o preço atual for uma porcentagem abaixo do último preço comprado, conforme definido DU_BUYDOWN |
+| `DOUBLE_UP_CAP` | 1 | **Valor: numérico - representa uma proporção.** Isso define a relação com o saldo de pares a ser usado para cada compra consecutiva ao dobrar. Defini-lo para 0.5 significaria que ele usa uma proporção de 0.5: 1 para calcular a média para baixo. Recomenda-se definir isso o mais alto possível, para aumentar sua chance de realmente reduzir a média e vender com lucro. Exemplo com razão de 1: compra inicial de 100 LTC, primeira ordem de compra dupla é 100 LTC, segunda será de 200 LTC, depois 400 LTC, etc. Exemplo com razão de 0.5: compra inicial de 100 LTC, ordem de compra dupla 50 LTC, depois 75 LTC, depois 112.5 LTC. |
+| `DU_CAP_COUNT` | 0 | **Valor: numérico - representa um número.** Limita a quantidade de vezes que uma ordem dupla pode ser colocada para um par. A configuração padrão de 1 limitaria o dobro a apenas 1 compra antes de esperar pela venda. Quando você define isso mais alto, o bot investirá mais e obterá um preço médio mais baixo para se livrar de suas bags mais rapidamente. |
+| `DU_BUYDOWN` | 2 | **Valor: numéricos, variando entre 0 e 100 - representa uma porcentagem.** A queda de preço mínima em comparação com o último preço comprado que precisa ocorrer para compras duplas a serem feitas. |
+| `RSI_DU_BUY` | 30 | **Valor: numéricos, variando entre 0 e 100.** Use isso para especificar o nível máximo de RSI para compra quando `DU_METHOD` estiver definido como RSI. |
+| `STDV` | 2 | **Valor: numérico (recomendado: entre 1.9 e 2.1) - representa um valor multiplicador usado no cálculo das bandas de bollinger.** Este valor define o multiplicador usado para o cálculo das bandas de bollinger inferior e superior. Isso só é usado quando `DU_METHOD` está definido como HIGHBB. |
+
+## Parâmetros não utilizados
+Essas configurações não têm função `pp` e atuam como espaços reservados. **Não os remova**.
+
+| Parâmetro | Descrição |
+| --- | --- |
+| `PERIOD` | Placeholder. |
+| `BUY_LEVEL` | Placeholder. |
+| `GAIN` | Placeholder. |
+| `HIGH_BB` | Placeholder. |
+| `LOW_BB` | Placeholder.|
+| `SLOW_SMA` | Placeholder. |
+| `FAST_SMA` | Placeholder. |
+| `MACD_SHORT` | Placeholder. |
+| `MACD_LONG` | Placeholder. |
+| `MACD_SIGNAL` | Placeholder. |
+| `ATRX` | Placeholder. |
+| `ATR_PERIOD` | Placeholder. |
