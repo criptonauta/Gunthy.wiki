@@ -23,7 +23,7 @@
    * [Bollinger Bands](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
    * [Bollinger Bands (TA)](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands-TA)
    * [EMAspread](https://github.com/criptonauta/Gunthy/wiki/EMAspread)
-   * Emotionless
+   * [Emotionless](https://github.com/criptonauta/Gunthy/wiki/Emotionless)
    * Gain
    * Ichimoku
    * MACD
