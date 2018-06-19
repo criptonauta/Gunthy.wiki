@@ -26,7 +26,7 @@
    * [Emotionless](https://github.com/criptonauta/Gunthy/wiki/Emotionless)
    * [Gain](https://github.com/criptonauta/Gunthy/wiki/Gain)
    * [Ichimoku](https://github.com/criptonauta/Gunthy/wiki/Ichimoku)
-   * MACD
+   * [MACD](https://github.com/criptonauta/Gunthy/wiki/MACD)
    * MACDH
    * PingPong
    * StepGain
