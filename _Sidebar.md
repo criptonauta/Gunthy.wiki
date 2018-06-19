@@ -25,7 +25,7 @@
    * [EMAspread](https://github.com/criptonauta/Gunthy/wiki/EMAspread)
    * [Emotionless](https://github.com/criptonauta/Gunthy/wiki/Emotionless)
    * [Gain](https://github.com/criptonauta/Gunthy/wiki/Gain)
-   * Ichimoku
+   * [Ichimoku](https://github.com/criptonauta/Gunthy/wiki/Ichimoku)
    * MACD
    * MACDH
    * PingPong
