@@ -1,7 +1,7 @@
 # ADX
 Essa estratégia é baseada no [ADX](https://www.investopedia.com/articles/trading/07/adx-trend-indicator.asp), que indica uma forte tendência de alta permitindo que o Gunbot compre quando os preços estão subindo. As ordens de venda são colocadas quando os preços caem e uma forte tendência de baixa é medida.
 
-Para refinar essa estratégia, outros indicadores estão disponíveis para serem usados ​​como confirmação tanto para compra quanto para venda. Por exemplo, você poderia ter Gunbot comprar quando os preços estão subindo com uma forte tendência e quando o RSI é menor igual a 40.
+Para refinar essa estratégia, outros indicadores estão disponíveis para serem usados ​​como confirmação tanto para compra quanto para venda. Por exemplo, você poderia fazer o Gunbot comprar quando os preços estão subindo com uma forte tendência e quando o RSI é menor igual a 40.
 
 >**Aviso:** Restrições normais como "compre uma vez, venda uma vez" não se aplicam a esta estratégia: cada vez que o critério de compra ocorrer,
 > o Gunbot colocará uma ordem de compra tão alta quanto definida em `TRADING_LIMIT`. O ganho não é um fator, portanto, esteja ciente de que as ordens de vendas podem levar a perdas.
