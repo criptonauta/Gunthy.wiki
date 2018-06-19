@@ -128,8 +128,6 @@ Essas configurações não têm função `gain` e atuam como espaços reservados
 
 | Parâmetro | Descrição |
 | --- | --- |
-| Parâmetro | Descrição |
-| --- | --- |
 | `HIGH_BB` | Placeholder. |
 | `LOW_BB` | Placeholder. |
 | `SLOW_SMA` | Placeholder. |
