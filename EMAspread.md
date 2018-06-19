@@ -13,14 +13,14 @@ Aviso: Restrições normais como "compre uma vez, venda uma vez" não se aplicam
 
 >**Conteúdo:**
 >
-> 1. Parâmetros de estratégia
-> 2. Compra
-> 3. Venda
-> 4. Geral
-> 5. TrailMe!
-> 6. Indicadores de confirmação
-> 7. Negociação de reversão
-> 8. Double Up
+> 1. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/EMAspread#par%C3%A2metros-de-estrat%C3%A9gia)
+> 2. [Compra](https://github.com/criptonauta/Gunthy/wiki/EMAspread#comprando)
+> 3. [Venda](https://github.com/criptonauta/Gunthy/wiki/EMAspread#vendendo)
+> 4. [Geral](https://github.com/criptonauta/Gunthy/wiki/EMAspread#geral)
+> 5. [TrailMe!](https://github.com/criptonauta/Gunthy/wiki/EMAspread#trailme)
+> 6. [Indicadores de confirmação](https://github.com/criptonauta/Gunthy/wiki/EMAspread#indicadores-de-confirma%C3%A7%C3%A3o)
+> 7. [Negociação de reversão](https://github.com/criptonauta/Gunthy/wiki/EMAspread#negocia%C3%A7%C3%A3o-de-revers%C3%A3o)
+> 8. [Double Up](https://github.com/criptonauta/Gunthy/wiki/EMAspread#double-up)
 
 ![](https://user-images.githubusercontent.com/2372008/41104585-01701d7e-6a6c-11e8-9a99-33432958ce73.PNG)
 
