@@ -25,13 +25,16 @@ As opções de configurações `emotionless` a seguir estão disponíveis e pode
 
 Essas configurações são globais e se aplicam a todos os pares que executam essa estratégia. Quando você quiser que um parâmetro específico seja diferente para um ou mais pares, use um [override](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#overrides-substitui%C3%A7%C3%B5es) no nível de par.
 
+## Comprando
+Configurações de compra de estratégia são o principal gatilho para pedidos de compra. Esses parâmetros controlam a execução de ordens de compra ao usar `emotionless`.
+
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
 | `TRADING_LIMIT` | 0.002 | **Valor: numérico - representam um valor na moeda base.** Este valor define o limite de negociação para cada ordem de compra. Use apenas números inteiros para pares fiat. Quando você definir isso para 0.1 e trocar pares BTC-x, o Gunbot fará um pedido de compra no valor de 0,1 BTC cada vez que comprar. Ao negociar um par fiduciário como USDT-x, defina um número inteiro como 100 como `TRADING_LIMIT` |
 | `BUY_ENABLED` | true | **Valor: verdadeiro ou falso.** Definir isso como falso evita que o Gunbot faça ordens de compra. Nota: isso também afeta ordens de double up. Isso não impedirá que a negociação de reversão complete seu ciclo. Assim que a negociação de reversão for concluída e a venda final lucrativa for feita, as ordens de compra regulares serão impedidas. |
 
 ### Vendendo
-As configurações de venda de estratégia são o principal gatilho para pedidos de venda. Esses parâmetros controlam a execução de ordens de venda ao usar `bb` como estratégia de venda.
+As configurações de venda de estratégia são o principal gatilho para pedidos de venda. Esses parâmetros controlam a execução de ordens de venda ao usar `emotionless` como estratégia de venda.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
@@ -39,7 +42,7 @@ As configurações de venda de estratégia são o principal gatilho para pedidos
 | `SELL_ENABLED` | true | **Valor: verdadeiro ou falso.** Defina isso como false para evitar que o Gunbot faça pedidos de venda. |
 
 ### Geral
-Configurações gerais para `EMASPREAD`. Incluir os indicadores relevantes.
+Configurações gerais para `emotionless`. Incluir os indicadores relevantes.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
