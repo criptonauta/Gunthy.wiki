@@ -27,7 +27,7 @@
    * [Gain](https://github.com/criptonauta/Gunthy/wiki/Gain)
    * [Ichimoku](https://github.com/criptonauta/Gunthy/wiki/Ichimoku)
    * [MACD](https://github.com/criptonauta/Gunthy/wiki/MACD)
-   * MACDH
+   * [MACDH](https://github.com/criptonauta/Gunthy/wiki/MACDH)
    * PingPong
    * StepGain
    * SMAcross
