@@ -28,7 +28,7 @@
    * [Ichimoku](https://github.com/criptonauta/Gunthy/wiki/Ichimoku)
    * [MACD](https://github.com/criptonauta/Gunthy/wiki/MACD)
    * [MACDH](https://github.com/criptonauta/Gunthy/wiki/MACDH)
-   * PingPong
+   * [PingPong](https://github.com/criptonauta/Gunthy/wiki/PingPong)
    * StepGain
    * SMAcross
    * Trailing stop - stop limit
