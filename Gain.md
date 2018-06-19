@@ -18,7 +18,7 @@ Para refinar essa estratégia, outros indicadores estão disponíveis para serem
 ![](https://user-images.githubusercontent.com/2372008/40631012-76d296c8-62d8-11e8-8f09-6319b349955d.PNG)
 
 ## Parâmetros de estratégia
-As opções de configurações `EMASPREAD` a seguir estão disponíveis e podem ser definidas na guia estratégias da GUI ou na seção de estratégias do arquivo config.js.
+As opções de configurações `gain` a seguir estão disponíveis e podem ser definidas na guia estratégias da GUI ou na seção de estratégias do arquivo config.js.
 
 Essas configurações são globais e se aplicam a todos os pares que executam essa estratégia. Quando você quiser que um parâmetro específico seja diferente para um ou mais pares, use um [override](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#overrides-substitui%C3%A7%C3%B5es) no nível de par.
 
@@ -29,7 +29,7 @@ Essas configurações são globais e se aplicam a todos os pares que executam es
 | `BUY_ENABLED` | true | **Valor: verdadeiro ou falso.** Definir isso como falso evita que o Gunbot faça ordens de compra. Nota: isso também afeta ordens de double up. Isso não impedirá que a negociação de reversão complete seu ciclo. Assim que a negociação de reversão for concluída e a venda final lucrativa for feita, as ordens de compra regulares serão impedidas. |
 
 ### Vendendo
-As configurações de venda de estratégia são o principal gatilho para pedidos de venda. Esses parâmetros controlam a execução de ordens de venda ao usar `bb` como estratégia de venda.
+As configurações de venda de estratégia são o principal gatilho para pedidos de venda. Esses parâmetros controlam a execução de ordens de venda ao usar `gain` como estratégia de venda.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ As configurações de venda de estratégia são o principal gatilho para pedidos
 | `SELL_ENABLED` | true | **Valor: verdadeiro ou falso.** Defina isso como false para evitar que o Gunbot faça pedidos de venda. |
 
 ### Geral
-Configurações gerais para `bb`. Incluir os indicadores relevantes.
+Configurações gerais para `gain`. Incluir os indicadores relevantes.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
