@@ -4,7 +4,7 @@
 
 ![Gunbot logo](https://user-images.githubusercontent.com/2372008/41245451-59331202-6da8-11e8-8c00-b1a313acb6b8.png)
 
-| [Exchanges suportadas](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas) | [Estratégias de negociação disponíveis](https://github.com/criptonauta/Gunthy/wiki/5.-Sobre-as-estrat%C3%A9gias-do-Gunbot) | [Comprar Gunbot](https://gunbot.com.br/loja/) |
+| [Exchanges suportadas](https://github.com/criptonauta/Gunthy/wiki/2.-Exchanges-Suportadas) | [Estratégias de negociação disponíveis](https://github.com/criptonauta/Gunthy/wiki/5.-Sobre-as-estrat%C3%A9gias-do-Gunbot) | [Comprar Gunbot](https://gunbot.com.br/) |
 | --- | --- | ---|
 
 **O Gunbot é um trading bot criptomoedas avançado e fácil de usar. Você define sua estratégia de negociação e assiste o Gunbot fazer a negociação para você. Isso permitindo que você realize centenas de negociações lucrativas por dia, 24 horas por dia, sete dias por semana.**
