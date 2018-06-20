@@ -1,6 +1,6 @@
 # Exchanges suportadas pelo Gunbot
 
-Gunbot atualmente suporta negociação nas seguintes bolsas:
+Gunbot atualmente suporta negociação nas seguintes exchanges:
 
 * Binance
 * Bittrex
@@ -12,4 +12,4 @@ Gunbot atualmente suporta negociação nas seguintes bolsas:
 * Kucoin
 * Poloniex
 
-Suporte para novas trocas é regularmente adicionado.
+Suporte para novas exchanges é regularmente adicionado.
