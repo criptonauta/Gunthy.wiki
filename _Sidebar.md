@@ -29,7 +29,7 @@
    * [MACD](https://github.com/criptonauta/Gunthy/wiki/MACD)
    * [MACDH](https://github.com/criptonauta/Gunthy/wiki/MACDH)
    * [PingPong](https://github.com/criptonauta/Gunthy/wiki/PingPong)
-   * StepGain
+   * [StepGain](https://github.com/criptonauta/Gunthy/wiki/StepGain)
    * SMAcross
    * Trailing stop - stop limit
    * Time Series Analysis
