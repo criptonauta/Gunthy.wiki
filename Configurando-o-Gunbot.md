@@ -113,6 +113,8 @@ Se você quiser usar uma chave de API diferente para negociação do que a que v
 
 As seguintes opções existem para configurar chaves de exchanges. Preencha apenas aqueles que você realmente precisa e registre uma licença do Gunbot. O Gunbot requer todas as permissões da API, exceto retiradas.
 
+[Permissões de API](https://github.com/criptonauta/Gunthy/wiki/api) são diferentes para cada exchange.
+
 | Parâmetro | Valor padrão | Descrição |
 | :---: | :---: | --- |
 |`masterkey`|YOURMASTERAPIKEY| A chave da exchange usada para sua compra do Gunbot (ou a última chave registrada). Usado para autenticação com o servidor de licenças Gunbot. Não necessariamente usado para negociação, _a chave precisa existir na exchange_.|
