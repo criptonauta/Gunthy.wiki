@@ -31,7 +31,7 @@
    * [PingPong](https://github.com/criptonauta/Gunthy/wiki/PingPong)
    * [StepGain](https://github.com/criptonauta/Gunthy/wiki/StepGain)
    * [SMAcross](https://github.com/criptonauta/Gunthy/wiki/SMAcross)
-   * Trailing stop-stop limit
+   * [Trailing stop-stop limit](https://github.com/criptonauta/Gunthy/wiki/TSSL)
    * Time Series Analysis
 * **Diversos**
    * [Período de Candlesticks](https://github.com/criptonauta/Gunthy/wiki/6.Per%C3%ADodo-de-Candlesticks)
