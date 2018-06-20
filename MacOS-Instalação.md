@@ -22,7 +22,7 @@ Se você não quiser usar o Gunthy GUI, você pode começar a rodar o Gunbot Cor
 
 `./gunthy-macos`
 
-Ter problemas? Reinicie seu mac e tente as etapas exatas novamente. Vá para Solução de problemas se seus problemas persistirem.
+Ter problemas? Reinicie seu mac e tente as etapas exatas novamente. Vá para [Solução de problemas](https://github.com/criptonauta/Gunthy/wiki/Solu%C3%A7%C3%A3o-de-problemas) se seus problemas persistirem.
 
 ## Vídeo de Instalação
 ![](https://user-images.githubusercontent.com/2372008/34313103-28a55d5e-e769-11e7-9be1-5ac2872c1d1f.gif)
