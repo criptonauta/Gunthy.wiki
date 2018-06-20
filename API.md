@@ -8,15 +8,15 @@ Esta página mostra as configurações mínimas necessárias por troca para cria
 
 >**Conteúdo:**
 >
-> 1. Binance
-> 2. Bitfinex
-> 3. Bittrex
-> 4. CEX
-> 5. Cryptopia
-> 6. GDAX
-> 7. Kraken
-> 8. Kucoin
-> 9. Poloniex
+> 1. [Binance](https://github.com/criptonauta/Gunthy/wiki/API#binance)
+> 2. [Bitfinex](https://github.com/criptonauta/Gunthy/wiki/API#bitfinex)
+> 3. [Bittrex](https://github.com/criptonauta/Gunthy/wiki/API#bittrex)
+> 4. [CEX](https://github.com/criptonauta/Gunthy/wiki/API#cex)
+> 5. [Cryptopia](https://github.com/criptonauta/Gunthy/wiki/API#cryptopia)
+> 6. [GDAX](https://github.com/criptonauta/Gunthy/wiki/API#gdax)
+> 7. [Kraken](https://github.com/criptonauta/Gunthy/wiki/API#kraken)
+> 8. [Kucoin](https://github.com/criptonauta/Gunthy/wiki/API#kucoin)
+> 9. [Poloniex](https://github.com/criptonauta/Gunthy/wiki/API#poloniex)
 
 ## Binance
 ![](https://user-images.githubusercontent.com/2372008/41608791-a2958df2-73e9-11e8-9546-eb5d51c57cef.png)
