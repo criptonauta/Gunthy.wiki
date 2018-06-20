@@ -26,6 +26,7 @@ Começando com a Gunbot, uma nova UI baseada em navegador está oficialmente dis
 Para iniciar o Gunthy GUI, rode o executável _gunthy-gui_ e abra o seguinte endereço em um navegador no mesmo sistema: `localhost:5000` (navegadores modernos recomendados, de preferência Chrome ou Firefox).
 
 [Começando com Gunthy UI](https://github.com/criptonauta/Gunthy/wiki/Usando-a-Gunthy-GUI)
+
 [Leia sobre como funcionam os pares no Gunbot](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#pares)
 ## 4. Opcional: configure manualmente o arquivo de configuração JSON
 Se você preferir executar Gunbot sem GUI, você precisa editar o  arquivo config.js com um editor de texto. Este é o único arquivo de configuração para Gunbot onde você adiciona suas chaves de troca, edita as configurações e estratégias do seu bot e adiciona pares comerciais.
