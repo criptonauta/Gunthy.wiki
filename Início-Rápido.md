@@ -23,7 +23,7 @@ Começando com a Gunbot, uma nova UI baseada em navegador está oficialmente dis
 >* Novo sistema de configuração: salve várias predefinições para pares selecionados e configurações de negociação.
 >* Painel para selecionar sua configuração e começar a executar o Gunbot.
 
-Para iniciar o Gunthy GUI, execute o executável gunthy-gui e abra o seguinte endereço em um navegador no mesmo sistema: `localhost:5000` (navegadores modernos recomendados, de preferência Chrome ou Firefox).
+Para iniciar o Gunthy GUI, rode o executável _gunthy-gui_ e abra o seguinte endereço em um navegador no mesmo sistema: `localhost:5000` (navegadores modernos recomendados, de preferência Chrome ou Firefox).
 
 [Começando com Gunthy UI](https://github.com/criptonauta/Gunthy/wiki/Usando-a-Gunthy-GUI)
 
