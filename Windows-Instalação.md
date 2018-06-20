@@ -13,7 +13,7 @@
 
 Se você não quiser usar o Gunthy GUI, você pode começar a rodar o núcleo Gunbot iniciando gunthy.exe
 
-Tem problemas? Reinie seu computador e tente as etapas exatas novamente. Vá para Solução de problemas se seus problemas persistirem.
+Tem problemas? Reinie seu computador e tente as etapas exatas novamente. Vá para [Solução de problemas](https://github.com/criptonauta/Gunthy/wiki/Windows-Instala%C3%A7%C3%A3o) se seus problemas persistirem.
 
 ## Vídeo de Instalação
 
