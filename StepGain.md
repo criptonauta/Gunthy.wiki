@@ -1,4 +1,4 @@
->[Info sobre EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average).>
+>[Info sobre EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average).
 
 A Stepgain segue a tendência dos mercados e compra ou vende assim que a tendência se reverte. Supondo que uma inversão de tendência (da tendência de baixa para a tendência de alta) geralmente ocorre perto da parte inferior de um movimento de preço, isso permite que você compre logo após um preço embaixo. Da mesma forma, a venda ocorre quando uma tendência de alta se transforma em uma tendência de baixa.
 
