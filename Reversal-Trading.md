@@ -8,9 +8,9 @@ As taxas de negociação pagas durante a negociação de reversão são contabil
 
 >**Conteúdo**:
 >
-> 1. Como funciona
-> 2. Fluxogramas RT
-> 3. Configurações relevantes
+> 1. [Como funciona](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading#como-funciona)
+> 2. [Fluxogramas RT](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading#fluxogramas-rt)
+> 3. [Configurações relevantes](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading#configura%C3%A7%C3%B5es-relevantes)
 
 ![](https://user-images.githubusercontent.com/2372008/38331646-13c489aa-3854-11e8-95b4-8b9143edf69b.PNG)
 
