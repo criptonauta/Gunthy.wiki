@@ -44,7 +44,7 @@ Para criar sua configuração para condições de baixa, nomeie uma nova `Super 
 ![](https://user-images.githubusercontent.com/2372008/32149955-5f89230a-bd0c-11e7-89b9-9281c1d5432c.png)
 
 ## Escolha sua configuração e execute o Gunbot
-Vá para o painel, escolha a configuração que você deseja executar. Clique `Run Setup` para iniciar o Gunbot.
+Vá para o painel, escolha a configuração que você deseja executar. Clique _Run Gunbot_ para iniciar o Gunbot.
 
 Toda vez que você perceber que as condições do mercado mudaram e você precisa rodar o Gunbot com outra configuração, simplesmente pare a configuração em execução no painel e execute outra.
 
