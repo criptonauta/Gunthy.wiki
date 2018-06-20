@@ -38,6 +38,7 @@
    * [Reversal Trading](https://github.com/criptonauta/Gunthy/wiki/Reversal-Trading)
    * [Logs](https://github.com/criptonauta/Gunthy/wiki/Logs)
    * [Lidando com bags](https://github.com/criptonauta/Gunthy/wiki/6.d-Lidando-com-Bags)
+   * [API](https://github.com/criptonauta/Gunthy/wiki/api)
 * **Add-ons**
    * [TradingView](https://github.com/criptonauta/Gunthy/wiki/TradingView)
    * [CryptoSight](https://github.com/criptonauta/Gunthy/wiki/7.a-Cryptosight)
