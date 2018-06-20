@@ -3,7 +3,7 @@
 >
 > Requisitos como node.js e pm2 são fornecidos com o Gunbot, você não precisa instalá-los.
 
-1. Descompacte o arquivo .zip de liberação em uma nova pasta
+1. Descompacte o arquivo .zip em uma nova pasta
 
 2. Comece a executar o Gunthy GUI clicando duas vezes em gunthy-gui.exe
 
