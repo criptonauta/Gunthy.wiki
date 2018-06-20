@@ -177,11 +177,11 @@ Se você quiser substituir as configurações de pares usando a GUI, você pode 
 As configurações disponíveis para a configuração de estratégias são diferentes para cada estratégia. Descrições detalhadas de todos os parâmetros podem ser encontradas nas páginas que descrevem estratégias individuais.
 
 * [Sobre as estratégias do Gunbot](https://github.com/criptonauta/Gunthy/wiki/Sobre-as-estrat%C3%A9gias-do-Gunbot)
-* Bandas de Bollinger
-* Emotionless
-* Gain
-* Ichimoku
-* Ping-pong
-* StepGain
-* TSSL
+* [Bandas de Bollinger](https://github.com/criptonauta/Gunthy/wiki/Bollinger-Bands)
+* [Emotionless](https://github.com/criptonauta/Gunthy/wiki/Emotionless)
+* [Gain](https://github.com/criptonauta/Gunthy/wiki/Gain)
+* [Ichimoku](https://github.com/criptonauta/Gunthy/wiki/Ichimoku)
+* [Ping-pong](https://github.com/criptonauta/Gunthy/wiki/PingPong)
+* [StepGain](https://github.com/criptonauta/Gunthy/wiki/StepGain)
+* [TSSL](https://github.com/criptonauta/Gunthy/wiki/TSSL)
 * Estratégias customizadas (beta)
