@@ -43,4 +43,4 @@
    * [CryptoSight](https://github.com/criptonauta/Gunthy/wiki/7.a-Cryptosight)
    * [Acrônimos](https://github.com/criptonauta/Gunthy/wiki/Acr%C3%B4nimos)
 * **Solução de Problemas**
-   * [Solução de problemas]()
+   * [Solução de problemas](https://github.com/criptonauta/Gunthy/wiki/Solu%C3%A7%C3%A3o-de-problemas)
