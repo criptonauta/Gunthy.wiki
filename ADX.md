@@ -25,14 +25,15 @@ As opções de configurações `ADX` a seguir estão disponíveis e podem ser de
 Essas configurações são globais e se aplicam a todos os pares que executam essa estratégia. Quando você quiser que um parâmetro específico seja diferente para um ou mais pares, use um [override](https://github.com/criptonauta/Gunthy/wiki/Configurando-o-Gunbot#overrides-substitui%C3%A7%C3%B5es) no nível de par.
 
 ### Comprando
-Esses parâmetros controlam a execução de ordens de compra ao usar `ADX `como estratégia de compra.
+Esses parâmetros controlam a execução de ordens de compra ao usar `ADX` como estratégia de compra.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
 | `TRADING_LIMIT` | 0.002 | **Valor: numérico - representam um valor na moeda base.** Este valor define o limite de negociação para cada ordem de compra. Use apenas números inteiros para pares fiat. Quando você definir isso para 0.1 e trocar pares BTC-x, o Gunbot fará um pedido de compra no valor de 0,1 BTC cada vez que comprar. Ao negociar um par fiduciário como USDT-x, defina um número inteiro como 100 como `TRADING_LIMIT` |
 | `BUY_ENABLED` | true | **Valor: verdadeiro ou falso.** Definir isso como falso evita que o Gunbot faça ordens de compra. Nota: isso também afeta ordens de double up. Isso não impedirá que a negociação de reversão complete seu ciclo. Assim que a negociação de reversão for concluída e a venda final lucrativa for feita, as ordens de compra regulares serão impedidas. |
+
 ### Vendendo
-Esses parâmetros controlam a execução de ordens de venda ao usar `ADX `como estratégia de compra.
+Esses parâmetros controlam a execução de ordens de venda ao usar `ADX` como estratégia de compra.
 
 | Parâmetro | Valor Padrão | Descrição |
 | --- | --- | --- |
@@ -57,7 +58,7 @@ Configurações gerais para `ADX`. Incluir os indicadores relevantes.
 | `IGNORE_TRADES_BEFORE` | 0 | **Valor: timestamp unix em milissegundos (em GMT)** Parâmetro opcional para forçar o Gunbot a não considerar nenhuma negociação antes do registro de data e hora definido. Só use isso quando souber o que está fazendo e, por exemplo, quiser impedir que o RT seja iniciado em um par em que a última ordem de venda resultou em uma perda. Usar [https://currentmillis.com/](https://currentmillis.com/) para converter o horário legível em GMT para timestamps unix, use o timestamp em milissegundos. |
 
 ## TrailMe!
-Parâmetros para configurar o trailing adicional para vários tipos de ordens. Trailing funciona exatamente como na estratégia TSSL, sendo a diferença o ponto de partida do trailing.
+Parâmetros para configurar o trailing adicional para vários tipos de ordens. Trailing funciona exatamente como na estratégia [TSSL](https://github.com/Criptonauta/Gunthy/wiki/TSSL), sendo a diferença o ponto de partida do trailing.
 As ordens resultantes de trailing são colocadas apenas quando os critérios da estratégia principal são atendidos e os indicadores de confirmação (se houver) permitirem a ordem.
 
 | Parâmetro | Valor Padrão | Descrição |
