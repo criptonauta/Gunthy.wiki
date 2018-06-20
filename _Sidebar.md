@@ -30,8 +30,8 @@
    * [MACDH](https://github.com/criptonauta/Gunthy/wiki/MACDH)
    * [PingPong](https://github.com/criptonauta/Gunthy/wiki/PingPong)
    * [StepGain](https://github.com/criptonauta/Gunthy/wiki/StepGain)
-   * SMAcross
-   * Trailing stop - stop limit
+   * [SMAcross](https://github.com/criptonauta/Gunthy/wiki/SMAcross)
+   * Trailing stop-stop limit
    * Time Series Analysis
 * **Diversos**
    * [Período de Candlesticks](https://github.com/criptonauta/Gunthy/wiki/6.Per%C3%ADodo-de-Candlesticks)
