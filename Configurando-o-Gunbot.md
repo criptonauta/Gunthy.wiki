@@ -49,8 +49,8 @@ Quando você quiser que o Gunbot envie notificações do Telegram para cada nego
 Etapas necessárias:
 
 1. Fale com @botfather e salve o token de bot mostrado. Crie um novo bot com o comando /newbot e escolha um nome e nome de usuário para o seu bot.
-2. Fale com @myidbot para ver seu ID de telegrama, salve-o.
-3. Ative notificações de telegrama para o Gunbot e insira o token e o ID que você acabou de anotar.
+2. Fale com @myidbot para ver seu ID de telegram, salve-o.
+3. Ative notificações de telegram para o Gunbot e insira o token e o ID que você acabou de anotar.
 4. Inicie um bate-papo com o nome de usuário que você escolheu para o seu bot e aperte o botão Iniciar.
 
 | Parâmetro | Valor padrão | Descrição |
