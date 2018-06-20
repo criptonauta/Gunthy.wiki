@@ -1,6 +1,6 @@
 # Começando com a Gunthy GUI
 
-A nova interface do usuário introduz uma nova maneira de lidar com estratégias e pares: agora você pode salvar predefinições de suas configurações para que elas sejam executadas a qualquer momento (chamadas 'configurações'). Familiarize-se com os conceitos básicos.
+A nova interface do usuário introduz uma nova maneira de lidar com estratégias e pares: agora você pode salvar predefinições de suas configurações para que elas sejam executadas a qualquer momento (chamadas 'setups'). Familiarize-se com os conceitos básicos.
 
 >Use somente a função de importação para importar arquivos config.js da mesma versão do Gunbot!
 
