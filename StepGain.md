@@ -10,7 +10,7 @@ Como opção, você pode usar indicadores como RSI ou Estocástico como confirma
 
 >**Conteúdo:**
 >
-> 1. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/STEPGAIN#par%C3%A2metros-de-estrat%C3%A9gia)
+> 1. [Parâmetros de estratégia](https://github.com/criptonauta/Gunthy/wiki/StepGain#par%C3%A2metros-de-estrat%C3%A9gia)
 > 2. [Compra](https://github.com/criptonauta/Gunthy/wiki/StepGain#comprando)
 > 3. [Venda](https://github.com/criptonauta/Gunthy/wiki/StepGain#vendendo)
 > 4. [Geral](https://github.com/criptonauta/Gunthy/wiki/StepGain#geral)
